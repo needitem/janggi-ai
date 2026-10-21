@@ -1,0 +1,85 @@
+{
+ "binary": "../tune/src/stockfish",
+ "openings": "../data/openings.json",
+ "evalfile": "../nets/janggi-9991472750de.nnue",
+ "r_end": 0.005,
+ "params": {
+  "FutMargin": {
+   "start": 214,
+   "min": 100,
+   "max": 330,
+   "c_end": 16
+  },
+  "RedRound": {
+   "start": 534,
+   "min": 300,
+   "max": 800,
+   "c_end": 40
+  },
+  "RedThr": {
+   "start": 904,
+   "min": 600,
+   "max": 1200,
+   "c_end": 60
+  },
+  "RedMul": {
+   "start": 219,
+   "min": 170,
+   "max": 270,
+   "c_end": 8
+  },
+  "NmpBase": {
+   "start": 159,
+   "min": 60,
+   "max": 260,
+   "c_end": 14
+  },
+  "NmpRBase": {
+   "start": 1090,
+   "min": 800,
+   "max": 1400,
+   "c_end": 60
+  },
+  "NmpRDepth": {
+   "start": 81,
+   "min": 40,
+   "max": 130,
+   "c_end": 6
+  },
+  "NmpEvalDiv": {
+   "start": 205,
+   "min": 120,
+   "max": 320,
+   "c_end": 14
+  },
+  "SeeCapture": {
+   "start": 218,
+   "min": 100,
+   "max": 340,
+   "c_end": 16
+  },
+  "FutParBase": {
+   "start": 174,
+   "min": 80,
+   "max": 280,
+   "c_end": 14
+  },
+  "FutParDepth": {
+   "start": 157,
+   "min": 80,
+   "max": 240,
+   "c_end": 12
+  },
+  "StatDiv": {
+   "start": 14721,
+   "min": 8000,
+   "max": 22000,
+   "c_end": 900
+  }
+ },
+ "tc": "5+0.05",
+ "concurrency": 5,
+ "iterations": 4000,
+ "state": "spsa_state.json",
+ "log": "spsa_log.jsonl"
+}

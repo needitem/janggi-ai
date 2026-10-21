@@ -1,0 +1,1810 @@
+[
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "b1d4",
+   "h10f7"
+  ],
+  "cp": 12
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "e9d9"
+  ],
+  "cp": 46
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "f10f9"
+  ],
+  "cp": -37
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e3",
+   "i7i6"
+  ],
+  "cp": -46
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "i7i6"
+  ],
+  "cp": 26
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "f1f2",
+   "i7i6"
+  ],
+  "cp": 22
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "e9f9"
+  ],
+  "cp": 50
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a1a2",
+   "a7a6"
+  ],
+  "cp": 5
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e4e5",
+   "e9f9"
+  ],
+  "cp": 4
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "e7d7"
+  ],
+  "cp": -32
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "c4d4",
+   "d10d9"
+  ],
+  "cp": -23
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "g1f3",
+   "f10f9"
+  ],
+  "cp": 18
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "a10a8"
+  ],
+  "cp": 10
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2e3",
+   "i10i9"
+  ],
+  "cp": 3
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "e7e6"
+  ],
+  "cp": -17
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "g7f7"
+  ],
+  "cp": -7
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "c7b7"
+  ],
+  "cp": -15
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "f1f2",
+   "e9e8"
+  ],
+  "cp": 48
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "c4d4",
+   "e9d9"
+  ],
+  "cp": 44
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "e7d7"
+  ],
+  "cp": 33
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "i7h7"
+  ],
+  "cp": -27
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "d10d9"
+  ],
+  "cp": -48
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "h1i3",
+   "c7c6"
+  ],
+  "cp": 40
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c4c5",
+   "d10d9"
+  ],
+  "cp": -44
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "e7d7"
+  ],
+  "cp": -27
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "i7h7"
+  ],
+  "cp": 17
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i4i5",
+   "h10f7"
+  ],
+  "cp": -43
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "b1d4",
+   "g10f8"
+  ],
+  "cp": 26
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "h1f4",
+   "e9f9"
+  ],
+  "cp": -14
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "e9d8"
+  ],
+  "cp": 10
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "i7i6"
+  ],
+  "cp": -17
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a1a3",
+   "h10f7"
+  ],
+  "cp": 19
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "e7e6"
+  ],
+  "cp": 4
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "i4h4",
+   "e9e10"
+  ],
+  "cp": -9
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "c7d7"
+  ],
+  "cp": -37
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "e9d9"
+  ],
+  "cp": -12
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "e9d9"
+  ],
+  "cp": 27
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "c7d7"
+  ],
+  "cp": 15
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "e9f9"
+  ],
+  "cp": 32
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "h1i3",
+   "i10i9"
+  ],
+  "cp": -27
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "i10i8"
+  ],
+  "cp": -12
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "a4b4",
+   "h10f7"
+  ],
+  "cp": -14
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "c4d4",
+   "a10a8"
+  ],
+  "cp": 22
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "e7e6"
+  ],
+  "cp": 0
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "a10a9"
+  ],
+  "cp": -29
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c1d3",
+   "a7a6"
+  ],
+  "cp": 10
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "g7f7"
+  ],
+  "cp": -44
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "e9d8"
+  ],
+  "cp": -11
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "h1f4",
+   "b10a8"
+  ],
+  "cp": 34
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "e7d7"
+  ],
+  "cp": 25
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "e7d7"
+  ],
+  "cp": 1
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a1a2",
+   "d10d9"
+  ],
+  "cp": 33
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "a1a2",
+   "a10a9"
+  ],
+  "cp": -29
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a1a2",
+   "c7d7"
+  ],
+  "cp": 40
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g4g5",
+   "a10a8"
+  ],
+  "cp": 4
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "g1f3",
+   "e9f9"
+  ],
+  "cp": 50
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "i4h4",
+   "g10f8"
+  ],
+  "cp": 23
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "e9f9"
+  ],
+  "cp": -23
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "e9f9"
+  ],
+  "cp": -25
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "e7e6"
+  ],
+  "cp": -38
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "h1i3",
+   "c7d7"
+  ],
+  "cp": -28
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "g7g6"
+  ],
+  "cp": 16
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a4a5",
+   "g7g6"
+  ],
+  "cp": -29
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "e7f7"
+  ],
+  "cp": 40
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "c7d7"
+  ],
+  "cp": 9
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a4b4",
+   "i7h7"
+  ],
+  "cp": 0
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "c4c5",
+   "d10d9"
+  ],
+  "cp": 35
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "i7i6"
+  ],
+  "cp": 23
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "a7b7"
+  ],
+  "cp": 11
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "c4c5",
+   "e7f7"
+  ],
+  "cp": -30
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "i10i9"
+  ],
+  "cp": -23
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "c7d7"
+  ],
+  "cp": 35
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "e9f9"
+  ],
+  "cp": 17
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "b10d7"
+  ],
+  "cp": 47
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g4g5",
+   "d10d9"
+  ],
+  "cp": -32
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "c7c6"
+  ],
+  "cp": 5
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "i10i9"
+  ],
+  "cp": -14
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "e9e10"
+  ],
+  "cp": -29
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a1a3",
+   "g7h7"
+  ],
+  "cp": -28
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "e7d7"
+  ],
+  "cp": -15
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g4g5",
+   "g7f7"
+  ],
+  "cp": 20
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "g10f8"
+  ],
+  "cp": -31
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a1a3",
+   "c7c6"
+  ],
+  "cp": -20
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "c7d7"
+  ],
+  "cp": 48
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "c4c5",
+   "g7g6"
+  ],
+  "cp": 8
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a4a5",
+   "c7d7"
+  ],
+  "cp": -21
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "c7b7"
+  ],
+  "cp": -24
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "i1i2",
+   "a10a9"
+  ],
+  "cp": -17
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "e9f8"
+  ],
+  "cp": -27
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "c7d7"
+  ],
+  "cp": -45
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "f10f9"
+  ],
+  "cp": 37
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "i10i8"
+  ],
+  "cp": -20
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "h1f4",
+   "c7c6"
+  ],
+  "cp": 10
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e4e5",
+   "i10i9"
+  ],
+  "cp": -35
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "a10a8"
+  ],
+  "cp": -37
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4g5",
+   "e9f9"
+  ],
+  "cp": 0
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "b10a8"
+  ],
+  "cp": -12
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a4a5",
+   "c10d8"
+  ],
+  "cp": 37
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "e7e6"
+  ],
+  "cp": 50
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "e9e10"
+  ],
+  "cp": 6
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "i7h7"
+  ],
+  "cp": 26
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "e9d9"
+  ],
+  "cp": -44
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i4i5",
+   "c7d7"
+  ],
+  "cp": 49
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "c7d7"
+  ],
+  "cp": 46
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "a4a5",
+   "e9f9"
+  ],
+  "cp": 11
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "b1d4",
+   "e9d8"
+  ],
+  "cp": 16
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c1d3",
+   "g7g6"
+  ],
+  "cp": -41
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "f10e10"
+  ],
+  "cp": -23
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e4d4",
+   "e7d7"
+  ],
+  "cp": 41
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "i10i9"
+  ],
+  "cp": -2
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "i10i9"
+  ],
+  "cp": 3
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "b10d7"
+  ],
+  "cp": 37
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "i4i5",
+   "e9f8"
+  ],
+  "cp": 35
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "i7i6"
+  ],
+  "cp": 9
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "i10i8"
+  ],
+  "cp": -18
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e4e5",
+   "e7f7"
+  ],
+  "cp": 41
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g1f3",
+   "g7f7"
+  ],
+  "cp": 47
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "e9d8"
+  ],
+  "cp": -20
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "g7f7"
+  ],
+  "cp": -25
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "g7g6"
+  ],
+  "cp": 3
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "g10f8"
+  ],
+  "cp": 42
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "h1f4",
+   "e7d7"
+  ],
+  "cp": 8
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a1a2",
+   "a10a9"
+  ],
+  "cp": -29
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "d10e10"
+  ],
+  "cp": 46
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "c7b7"
+  ],
+  "cp": -28
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "g7g6"
+  ],
+  "cp": 20
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "g1f3",
+   "g10f8"
+  ],
+  "cp": 26
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "e7f7"
+  ],
+  "cp": 5
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2e3",
+   "e9e10"
+  ],
+  "cp": -41
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "i7h7"
+  ],
+  "cp": -46
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "e7f7"
+  ],
+  "cp": -19
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a4a5",
+   "a7a6"
+  ],
+  "cp": -16
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "e9d8"
+  ],
+  "cp": 14
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i4i5",
+   "e9e10"
+  ],
+  "cp": -12
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "f1f2",
+   "c7d7"
+  ],
+  "cp": -27
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "g10f8"
+  ],
+  "cp": -27
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "a1a2",
+   "g10f8"
+  ],
+  "cp": 31
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "e7f7"
+  ],
+  "cp": -17
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "g7f7"
+  ],
+  "cp": -2
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "a10a8"
+  ],
+  "cp": -7
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "i1i2",
+   "a10a8"
+  ],
+  "cp": -9
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e3",
+   "a10a8"
+  ],
+  "cp": -35
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "i10i9"
+  ],
+  "cp": 2
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "a10a8"
+  ],
+  "cp": 4
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "e9d9"
+  ],
+  "cp": -50
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "e9e8"
+  ],
+  "cp": 16
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "i4h4",
+   "a10a9"
+  ],
+  "cp": 49
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "c4c5",
+   "g7h7"
+  ],
+  "cp": 48
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "e7f7"
+  ],
+  "cp": 3
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e3",
+   "e9e10"
+  ],
+  "cp": 48
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4f4",
+   "a10a8"
+  ],
+  "cp": -40
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2d3",
+   "d10d9"
+  ],
+  "cp": 17
+ },
+ {
+  "setup": "초 상마상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "c7b7"
+  ],
+  "cp": 50
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a1a3",
+   "d10d9"
+  ],
+  "cp": -34
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "g4h4",
+   "d10d9"
+  ],
+  "cp": -48
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "c7c6"
+  ],
+  "cp": 18
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "d1e1",
+   "a7b7"
+  ],
+  "cp": -13
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "a4b4",
+   "i7h7"
+  ],
+  "cp": -10
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "i10i9"
+  ],
+  "cp": -26
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "f10e10"
+  ],
+  "cp": 6
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2f3",
+   "g7f7"
+  ],
+  "cp": -38
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e4d4",
+   "e9f9"
+  ],
+  "cp": -45
+ },
+ {
+  "setup": "초 마상상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "i7h7"
+  ],
+  "cp": -38
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "e9f8"
+  ],
+  "cp": 0
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2f2",
+   "e9e10"
+  ],
+  "cp": 3
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "e7e6"
+  ],
+  "cp": -5
+ },
+ {
+  "setup": "초 마상마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "i7h7"
+  ],
+  "cp": 33
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "i7i6"
+  ],
+  "cp": -6
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "a4a5",
+   "e7f7"
+  ],
+  "cp": 15
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "i4i5",
+   "g7f7"
+  ],
+  "cp": -39
+ },
+ {
+  "setup": "초 마상상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "g4g5",
+   "b10c8"
+  ],
+  "cp": -36
+ },
+ {
+  "setup": "초 마상마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "c4b4",
+   "g7g6"
+  ],
+  "cp": 45
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "b1a3",
+   "c7d7"
+  ],
+  "cp": 40
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "c4d4",
+   "c10d8"
+  ],
+  "cp": -32
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "b10c8"
+  ],
+  "cp": -10
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "a10a9"
+  ],
+  "cp": 9
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c4d4",
+   "a10a8"
+  ],
+  "cp": -1
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "d1d2",
+   "i7h7"
+  ],
+  "cp": 11
+ },
+ {
+  "setup": "초 마상마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "e7d7"
+  ],
+  "cp": -19
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "c4c5",
+   "g7f7"
+  ],
+  "cp": -18
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 상마마상 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "i4h4",
+   "e7d7"
+  ],
+  "cp": -50
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a1a3",
+   "e9f9"
+  ],
+  "cp": 37
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "c4d4",
+   "e9f8"
+  ],
+  "cp": 10
+ },
+ {
+  "setup": "초 마상마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ANBR w - - 0 1",
+  "moves": [
+   "e2e1",
+   "e9d9"
+  ],
+  "cp": 34
+ },
+ {
+  "setup": "초 마상상마 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "i10i8"
+  ],
+  "cp": 45
+ },
+ {
+  "setup": "초 상마마상 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "h1f4",
+   "i10i9"
+  ],
+  "cp": -29
+ },
+ {
+  "setup": "초 상마상마 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "a1a3",
+   "f10f9"
+  ],
+  "cp": 20
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "f1e1",
+   "e9d9"
+  ],
+  "cp": -17
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "h1f4",
+   "i7h7"
+  ],
+  "cp": 21
+ },
+ {
+  "setup": "초 상마마상 / 한 상마마상",
+  "fen": "rbna1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": [
+   "i1i3",
+   "b10d7"
+  ],
+  "cp": -20
+ },
+ {
+  "setup": "초 상마상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "e2d2",
+   "c7d7"
+  ],
+  "cp": 0
+ },
+ {
+  "setup": "초 상마상마 / 한 마상마상",
+  "fen": "rnba1anbr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ABNR w - - 0 1",
+  "moves": [
+   "h1i3",
+   "g7h7"
+  ],
+  "cp": -48
+ },
+ {
+  "setup": "초 상마마상 / 한 마상상마",
+  "fen": "rnba1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RBNA1ANBR w - - 0 1",
+  "moves": []
+ },
+ {
+  "setup": "초 마상상마 / 한 상마상마",
+  "fen": "rbna1abnr/4k4/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/4K4/RNBA1ABNR w - - 0 1",
+  "moves": []
+ }
+]

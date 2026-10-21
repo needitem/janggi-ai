@@ -1,0 +1,52 @@
+{
+  "binary": "../Fairy-Stockfish/src/stockfish",
+  "openings": "../data/openings.json",
+  "out": "stage1.jsonl",
+  "tc": "10+0.1",
+  "concurrency": 5,
+  "engines": {
+    "net2025": {
+      "EvalFile": "../nets/janggi-9991472750de.nnue"
+    },
+    "net2023": {
+      "EvalFile": "../nets/janggi-bc4db595cc85.nnue"
+    },
+    "net2022b": {
+      "EvalFile": "../nets/janggi-7fb17c3419dc.nnue"
+    },
+    "net2022a": {
+      "EvalFile": "../nets/janggi-77213f161f0f.nnue"
+    },
+    "net2022-03": {
+      "EvalFile": "../nets/janggi-ffbf1d95cea2.nnue"
+    },
+    "classical": {}
+  },
+  "pairs": [
+    [
+      "net2025",
+      "classical",
+      20
+    ],
+    [
+      "net2025",
+      "net2023",
+      100
+    ],
+    [
+      "net2025",
+      "net2022b",
+      60
+    ],
+    [
+      "net2025",
+      "net2022a",
+      60
+    ],
+    [
+      "net2025",
+      "net2022-03",
+      60
+    ]
+  ]
+}

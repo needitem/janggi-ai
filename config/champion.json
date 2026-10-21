@@ -1,0 +1,5 @@
+{
+  "name": "Fairy-Stockfish + janggi-9991472750de (2025)",
+  "binary": "Fairy-Stockfish/src/stockfish",
+  "options": {"EvalFile": "nets/janggi-9991472750de.nnue", "Threads": 8, "Hash": 512, "Move Overhead": 50}
+}
