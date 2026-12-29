@@ -239,7 +239,8 @@ function updateStatus(extra) {
 
 function setEval(scoreCho) {
   if (scoreCho === null || scoreCho === undefined) return;
-  const pct = 50 + 50 * Math.tanh(scoreCho / 600);
+  // Janggi-Stockfish의 승률 모델: 승률 = 1 / (1 + e^(-cp/91)), cp 100 = 75%
+  const pct = 100 / (1 + Math.exp(-scoreCho / 91));
   $('evalfill').style.width = pct.toFixed(1) + '%';
 }
 
@@ -273,6 +274,7 @@ async function engineMove() {
     if (sc !== undefined && sc !== null) {
       const mine = st.player === 'w' ? sc : -sc;
       txt = Math.abs(sc) > 20000 ? (mine > 0 ? '외통 수순이 보입니다 (내가 유리)' : 'AI가 외통 수순을 찾았습니다')
+          : Math.abs(sc) > 19000 ? (mine > 0 ? '점수 계산으로 내가 이기는 수순이 보입니다' : 'AI가 점수 계산으로 이기는 수순을 찾았습니다')
           : `평가 ${(mine / 100).toFixed(2)} (내 기준) · 깊이 ${d.depth ?? '-'}`;
       setEval(sc);
     }

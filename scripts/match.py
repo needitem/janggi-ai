@@ -6,14 +6,16 @@
 
 config 예시:
 {
-  "binary": "Fairy-Stockfish/src/stockfish",
-  "openings": "data/openings.json",
-  "out": "results/stage1.jsonl",
+  "binary": "../Fairy-Stockfish/src/stockfish",      # 엔진별 "binary"가 없을 때 쓰는 기본값
+  "openings": "../data/openings.json",               # 경로는 모두 설정 파일 위치 기준
+  "out": "janggi-sf-vs-fairy.jsonl",
   "tc": "5+0.05",
   "concurrency": 6,
-  "engines": {"net2025": {"EvalFile": "nets/janggi-9991472750de.nnue"}, "classical": {}},
-  "pairs": [["net2025", "classical", 40]]
+  "engines": {"janggi-sf": {"binary": "../Janggi-Stockfish/src/stockfish"},
+              "fairy-2025": {"EvalFile": "../nets/janggi-9991472750de.nnue"}},
+  "pairs": [["janggi-sf", "fairy-2025", 40]]
 }
+Janggi-Stockfish에 EvalFile을 주면 내장 평가망 대신 그 파일을 쓰므로 비워 둔다.
 """
 from __future__ import annotations
 
@@ -33,7 +35,7 @@ from uci import MATE_SCORE, EngineError, EngineSpec, UciEngine  # noqa: E402
 
 VARIANT = "janggi"
 TIME_GRACE_MS = 300      # 시간패 판정 여유 (백그라운드 부하로 인한 스케줄링 지연 흡수)
-RESIGN_CP = 800          # 양쪽 엔진이 연속으로 이 이상 차이를 인정하면 판정승
+RESIGN_CP = 800          # 양쪽 엔진이 각자의 cp 단위로 연속 이 이상 차이를 인정하면 판정승
 RESIGN_PLIES = 6
 MAX_PLIES = 600
 DEFAULT_OPTIONS = {"Hash": 64, "Threads": 1, "Move Overhead": 100}
