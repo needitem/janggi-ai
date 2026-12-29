@@ -1,7 +1,8 @@
 """대국용 개시 국면 생성.
 
 상차림 16가지(양측 각 4가지) x 첫 2수 무작위 조합 중 엔진 평가가 균형인 것만 남긴다.
-사용법: python make_openings.py <engine> <evalfile> <out.json> [per_setup] [seed]
+사용법: python make_openings.py <engine> <evalfile|-> <out.json> [per_setup] [seed]
+평가망에 -를 주면 엔진에 내장된 평가망을 쓴다 (Janggi-Stockfish).
 """
 from __future__ import annotations
 
@@ -43,7 +44,7 @@ def main() -> int:
     per_setup = int(sys.argv[4]) if len(sys.argv) > 4 else 12
     rng = random.Random(int(sys.argv[5]) if len(sys.argv) > 5 else 2026)
 
-    eng = UciEngine(EngineSpec("gen", engine_path, {"EvalFile": evalfile, "Hash": 64}), VARIANT)
+    eng = UciEngine(EngineSpec("gen", engine_path, {**({} if evalfile == "-" else {"EvalFile": evalfile}), "Hash": 64}), VARIANT)
     openings = []
     try:
         for label, fen in setup_fens():

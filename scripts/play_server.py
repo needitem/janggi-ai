@@ -165,6 +165,9 @@ class Handler(BaseHTTPRequestHandler):
                 return self._json(200, {"moves": moves, **state})
             think = THINK_MS.get(str(req.get("think", "normal")), THINK_MS["normal"])
             best, score, depth = self.engine.think(fen, moves, think)
+            # 엔진과 pyffish는 규칙 구현이 서로 다르므로 엔진 수도 검사한다
+            if best not in state["legal"]:
+                return self._json(500, {"error": f"엔진이 둘 수 없는 수를 냈습니다: {best}"})
             moves = moves + [best]
             stm_white_before = state["turn"] == "w"
             score_cho = None if score is None else (score if stm_white_before else -score)

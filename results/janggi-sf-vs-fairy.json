@@ -1,0 +1,22 @@
+{
+  "binary": "../Fairy-Stockfish/src/stockfish",
+  "openings": "../data/openings.json",
+  "out": "janggi-sf-vs-fairy.jsonl",
+  "tc": "10+0.1",
+  "concurrency": 3,
+  "engines": {
+    "janggi-sf": {
+      "binary": "../Janggi-Stockfish/src/stockfish"
+    },
+    "fairy-2025": {
+      "EvalFile": "../nets/janggi-9991472750de.nnue"
+    }
+  },
+  "pairs": [
+    [
+      "janggi-sf",
+      "fairy-2025",
+      100
+    ]
+  ]
+}

@@ -3,9 +3,11 @@ __pycache__/
 .DS_Store
 
 # setup.sh가 받아서 빌드하는 엔진 소스
+Janggi-Stockfish/
 Fairy-Stockfish/
 tune/src/
 build.log
+build-fairy.log
 tune/build.log
 
 # 평가망 추출에 쓴 x86 릴리스 바이너리
